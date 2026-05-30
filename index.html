@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <title>MetriCon – Privacy Policy</title>
+  <style>
+    :root {
+      --primary:    #7C3AED;
+      --primary-light: #EDE9FE;
+      --bg:         #F8F7FF;
+      --surface:    #FFFFFF;
+      --text:       #1E1B4B;
+      --muted:      #64748B;
+      --border:     #E2E8F0;
+      --green:      #10B981;
+      --blue:       #3B82F6;
+      --red:        #EF4444;
+      --amber:      #F59E0B;
+      --pink:       #EC4899;
+      --cyan:       #06B6D4;
+      --radius:     14px;
+      --shadow:     0 4px 24px rgba(124,58,237,.10);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                   "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 15px;
+    }
+
+    /* ───────── LAYOUT ───────── */
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+
+    /* ───────── HERO ───────── */
+    .hero {
+      background: linear-gradient(135deg, #7C3AED 0%, #4338CA 100%);
+      border-radius: 20px;
+      padding: 36px 32px;
+      color: #fff;
+      margin-bottom: 28px;
+      box-shadow: 0 8px 32px rgba(124,58,237,.35);
+    }
+    .hero-top { display:flex; align-items:center; gap:16px; margin-bottom:18px; }
+    .hero-icon {
+      width:52px; height:52px; border-radius:14px;
+      background:rgba(255,255,255,.2);
+      display:flex; align-items:center; justify-content:center;
+      font-size:26px; flex-shrink:0;
+    }
+    .hero h1 { font-size:26px; font-weight:800; letter-spacing:-.5px; }
+    .hero .subtitle { font-size:14px; opacity:.85; margin-top:2px; }
+    .hero .badge {
+      display:inline-flex; align-items:center; gap:6px;
+      background:rgba(255,255,255,.18); border-radius:8px;
+      padding:7px 12px; font-size:13px; font-weight:600;
+      margin-bottom:10px;
+    }
+    .hero .meta { font-size:12px; opacity:.65; }
+
+    /* ───────── SUMMARY CHIPS ───────── */
+    .summary-title { font-size:13px; font-weight:700; letter-spacing:.5px;
+      text-transform:uppercase; color:var(--muted); margin-bottom:12px; }
+    .chips { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:28px; }
+    .chip {
+      display:inline-block; padding:5px 13px;
+      border-radius:20px; font-size:12px; font-weight:600;
+      border:1px solid; cursor:default;
+    }
+
+    /* ───────── CARDS ───────── */
+    .card {
+      background:var(--surface); border:1px solid var(--border);
+      border-radius:var(--radius); padding:22px 24px;
+      margin-bottom:14px; box-shadow:var(--shadow);
+    }
+    .card-header {
+      display:flex; align-items:center; gap:12px; margin-bottom:14px;
+    }
+    .card-icon {
+      width:38px; height:38px; border-radius:10px; flex-shrink:0;
+      background:var(--primary-light);
+      display:flex; align-items:center; justify-content:center;
+      font-size:18px;
+    }
+    .card h2 {
+      font-size:16px; font-weight:700; color:var(--text);
+    }
+    .card p, .card li { color:var(--muted); font-size:14px; line-height:1.75; }
+    .card ul { padding-left:20px; margin-top:8px; }
+    .card ul li { margin-bottom:4px; }
+    .card p + p { margin-top:10px; }
+
+    /* ───────── LANGUAGE TOGGLE ───────── */
+    .lang-bar {
+      display:flex; justify-content:flex-end; gap:10px; margin-bottom:24px;
+    }
+    .lang-btn {
+      padding:7px 18px; border-radius:8px; border:1.5px solid var(--border);
+      background:var(--surface); font-size:13px; font-weight:600;
+      cursor:pointer; color:var(--muted); transition:all .2s;
+    }
+    .lang-btn.active {
+      background:var(--primary); color:#fff; border-color:var(--primary);
+    }
+
+    /* ───────── FOOTER ───────── */
+    footer {
+      text-align:center; margin-top:40px;
+      font-size:12px; color:var(--muted); opacity:.7;
+    }
+
+    /* ───────── RTL ARABIC ───────── */
+    [lang="ar"] { direction:rtl; }
+    [lang="ar"] .card ul { padding-left:0; padding-right:20px; }
+    [lang="ar"] .lang-bar { justify-content:flex-start; }
+    [lang="ar"] .card-header { flex-direction: row; }
+
+    @media(max-width:520px) {
+      .hero { padding:24px 20px; }
+      .hero h1 { font-size:22px; }
+      .card { padding:18px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container" id="app">
+
+  <!-- Language toggle -->
+  <div class="lang-bar">
+    <button class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
+    <button class="lang-btn" id="btn-ar" onclick="setLang('ar')">العربية</button>
+  </div>
+
+  <!-- ══════════ ENGLISH ══════════ -->
+  <div id="content-en">
+
+    <!-- Hero -->
+    <div class="hero">
+      <div class="hero-top">
+        <div class="hero-icon">🔒</div>
+        <div>
+          <h1>MetriCon</h1>
+          <div class="subtitle">Privacy Policy</div>
+        </div>
+      </div>
+      <div class="badge">✅ Zero personal data collected — Guaranteed</div>
+      <div class="meta">Last updated: January 2024 &nbsp;•&nbsp; Applies to all app versions &nbsp;•&nbsp; Package: com.m77med.metricon</div>
+    </div>
+
+    <!-- Quick summary -->
+    <div class="summary-title">Quick Summary</div>
+    <div class="chips">
+      <span class="chip" style="color:#10B981;border-color:#10B98133;background:#10B98110">✅ Fully Offline</span>
+      <span class="chip" style="color:#3B82F6;border-color:#3B82F633;background:#3B82F610">✅ No Ads</span>
+      <span class="chip" style="color:#7C3AED;border-color:#7C3AED33;background:#7C3AED10">✅ No Tracking</span>
+      <span class="chip" style="color:#F59E0B;border-color:#F59E0B33;background:#F59E0B10">✅ No Permissions</span>
+      <span class="chip" style="color:#EF4444;border-color:#EF444433;background:#EF444410">✅ No Account</span>
+      <span class="chip" style="color:#EC4899;border-color:#EC489933;background:#EC489910">✅ No Data Collected</span>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div class="card-icon">ℹ️</div>
+        <h2>1. Introduction</h2>
+      </div>
+      <p>Welcome to <strong>MetriCon</strong> ("we", "our", or "the App"). This Privacy Policy explains our practices regarding information when you use MetriCon on Android devices.</p>
+      <p>MetriCon is designed as a fully offline, privacy-respecting utility tool. We built this app on one simple principle: <strong>your data is yours, and we have no interest in it whatsoever.</strong></p>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><div class="card-icon">🗄️</div><h2>2. Data We Collect</h2></div>
+      <p>MetriCon does <strong>NOT</strong> collect any personal data. Specifically, we do not collect:</p>
+      <ul>
+        <li>Personal identifiers (name, email, phone number, device ID, advertising ID)</li>
+        <li>Location data (GPS, IP address, or approximate location)</li>
+        <li>Usage analytics or crash reports sent to external servers</li>
+        <li>Behavioral data or conversion history</li>
+        <li>Any information about your device or operating system</li>
+        <li>Any financial or payment information</li>
+      </ul>
+      <p>The App operates entirely on your device. <strong>No data ever leaves your phone.</strong></p>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><div class="card-icon">💾</div><h2>3. Local Storage Only</h2></div>
+      <p>MetriCon stores the following data <strong>locally on your device only</strong>:</p>
+      <ul>
+        <li>Your favorite categories (e.g., "Length", "Weight")</li>
+        <li>Your preferred display mode (Dark / Light)</li>
+        <li>Your preferred language (Arabic / English)</li>
+      </ul>
+      <p>This data is stored using Android's SharedPreferences system and is <strong>never transmitted anywhere</strong>. You can delete it at any time via: <em>Settings → Apps → MetriCon → Clear Data</em>.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><div class="card-icon">📡</div><h2>4. Internet Access</h2></div>
+      <p>MetriCon does <strong>NOT</strong> require or use an internet connection. The App does not:</p>
+      <ul>
+        <li>Connect to any server or external API</li>
+        <li>Download any remote content or updates</li>
+        <li>Sync any data to the cloud</li>
+        <li>Perform any network requests of any kind</li>
+      </ul>
+      <p>All unit conversion calculations are performed locally using built-in mathematical formulas. The App works perfectly in <strong>Airplane Mode</strong>.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><div class="card-icon">👥</div><h2>5. Third-Party Services</h2></div>
+      <p>MetriCon does <strong>NOT</strong> integrate any third-party services, including:</p>
+      <ul>
+        <li>No advertising networks (Google AdMob, Facebook Audience Network, etc.)</li>
+        <li>No analytics platforms (Firebase Analytics, Mixpanel, Amplitude, etc.)</li>
+        <li>No crash reporting services (Crashlytics, Sentry, Bugsnag, etc.)</li>
+        <li>No social login SDKs (Google Sign-In, Facebook Login, etc.)</li>
+        <li>No payment processors or in-app purchase SDKs</li>
+        <li>No cloud storage or sync services</li>
+      </ul>
+      <p>There are <strong>no third parties</strong> with access to any information about your App usage.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><div class="card-icon">👶</div><h2>6. Children's Privacy (COPPA)</h2></div>
+      <p>MetriCon is suitable for users of all ages, including children under 13. Since we collect no personal data whatsoever, the App fully complies with the <strong>Children's Online Privacy Protection Act (COPPA)</strong> and <strong>Google Play's Families Policy</strong>.</p>
+      <p>Parents and guardians can allow their children to use MetriCon without any privacy concerns.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><div class="card-icon">🔐</div><h2>7. Data Security</h2></div>
+      <p>Because MetriCon collects no personal data and makes no network connections, traditional data-security risks do not apply.</p>
+      <p>The minimal preferences stored locally are protected by Android's standard application sandboxing, which prevents other apps from accessing them. The release build uses <strong>code obfuscation (R8/ProGuard)</strong> to protect the App's integrity.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><div class="card-icon">🛡️</div><h2>8. App Permissions</h2></div>
+      <p>MetriCon requests <strong>ZERO dangerous permissions</strong>. The App does not request access to:</p>
+      <ul>
+        <li>Camera or microphone</li>
+        <li>Location (GPS or network-based)</li>
+        <li>Contacts or call log</li>
+        <li>Storage / files on your device</li>
+        <li>Phone state or identity</li>
+        <li>Biometric data</li>
+        <li>Nearby devices or Bluetooth</li>
+      </ul>
+      <p>The only implicit permission is <code>PROCESS_TEXT</code>, a standard Android feature enabling MetriCon to appear as a text-processing option in other apps.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><div class="card-icon">⚖️</div><h2>9. Your Rights (GDPR, CCPA & Applicable Law)</h2></div>
+      <p>Since we collect no personal data, there is nothing to access, correct, delete, or port. Nevertheless, you retain full control:</p>
+      <ul>
+        <li><strong>Right to erasure:</strong> Clear App data via Settings → Apps → MetriCon → Clear Data</li>
+        <li><strong>Right to portability:</strong> Not applicable — no external data stored</li>
+        <li><strong>Right to object:</strong> Not applicable — no data processing occurs</li>
+        <li><strong>Uninstall:</strong> Removes all local data immediately</li>
+      </ul>
+      <p>These rights apply regardless of your jurisdiction (EU/GDPR, California/CCPA, and others).</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><div class="card-icon">🔄</div><h2>10. Changes to This Policy</h2></div>
+      <p>We may update this Privacy Policy when we release new versions of MetriCon. If we introduce any new data practices, we will:</p>
+      <ul>
+        <li>Update this page with a new effective date</li>
+        <li>Notify users through the App update release notes on Google Play</li>
+        <li>Require explicit consent before any data collection begins</li>
+      </ul>
+      <p>Continued use of the App after changes constitutes acceptance of the updated policy.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><div class="card-icon">✅</div><h2>11. Google Play Data Safety Declaration</h2></div>
+      <p>In compliance with Google Play's Data Safety requirements:</p>
+      <ul>
+        <li><strong>Data collected:</strong> None</li>
+        <li><strong>Data shared with third parties:</strong> None</li>
+        <li><strong>Data encrypted in transit:</strong> Not applicable (no network activity)</li>
+        <li><strong>Users can request data deletion:</strong> Yes — via Clear Data in device Settings</li>
+        <li><strong>Follows Google Play Families Policy:</strong> Yes</li>
+        <li><strong>Security practices verified:</strong> Yes — code obfuscation (R8) enabled</li>
+      </ul>
+    </div>
+
+  </div><!-- /content-en -->
+
+  <!-- ══════════ ARABIC ══════════ -->
+  <div id="content-ar" lang="ar" style="display:none">
+
+    <div class="hero">
+      <div class="hero-top">
+        <div class="hero-icon">🔒</div>
+        <div>
+          <h1>MetriCon</h1>
+          <div class="subtitle">سياسة الخصوصية</div>
+        </div>
+      </div>
+      <div class="badge">✅ لا نجمع أي بيانات شخصية — ضمانة قاطعة</div>
+      <div class="meta">آخر تحديث: يناير ٢٠٢٤ &nbsp;•&nbsp; سارية على جميع إصدارات التطبيق &nbsp;•&nbsp; المعرّف: com.m77med.metricon</div>
+    </div>
+
+    <div class="summary-title">ملخص سريع</div>
+    <div class="chips">
+      <span class="chip" style="color:#10B981;border-color:#10B98133;background:#10B98110">✅ يعمل بدون إنترنت</span>
+      <span class="chip" style="color:#3B82F6;border-color:#3B82F633;background:#3B82F610">✅ بدون إعلانات</span>
+      <span class="chip" style="color:#7C3AED;border-color:#7C3AED33;background:#7C3AED10">✅ بدون تتبع</span>
+      <span class="chip" style="color:#F59E0B;border-color:#F59E0B33;background:#F59E0B10">✅ بدون صلاحيات</span>
+      <span class="chip" style="color:#EF4444;border-color:#EF444433;background:#EF444410">✅ بدون حساب</span>
+      <span class="chip" style="color:#EC4899;border-color:#EC489933;background:#EC489910">✅ بدون جمع بيانات</span>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><div class="card-icon">ℹ️</div><h2>١. مقدمة</h2></div>
+      <p>مرحباً بك في <strong>MetriCon</strong> ("نحن" أو "التطبيق"). توضح سياسة الخصوصية هذه ممارساتنا فيما يتعلق بالمعلومات عند استخدامك لـ MetriCon على أجهزة Android.</p>
+      <p>صُمِّم MetriCon ليعمل بالكامل بدون إنترنت، مع احترام كامل للخصوصية. بنينا هذا التطبيق على مبدأ بسيط: <strong>بياناتك ملكك وحدك، ولا نهتم بها إطلاقاً.</strong></p>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><div class="card-icon">🗄️</div><h2>٢. البيانات التي نجمعها</h2></div>
+      <p>MetriCon <strong>لا يجمع</strong> أي بيانات شخصية. تحديداً، لا نجمع:</p>
+      <ul>
+        <li>المعرّفات الشخصية (الاسم، البريد الإلكتروني، رقم الهاتف، معرّف الجهاز، معرّف الإعلانات)</li>
+        <li>بيانات الموقع الجغرافي (GPS، عنوان IP، أو الموقع التقريبي)</li>
+        <li>تحليلات الاستخدام أو تقارير الأعطال المُرسلة لخوادم خارجية</li>
+        <li>البيانات السلوكية أو سجل عمليات التحويل</li>
+        <li>أي معلومات عن جهازك أو نظام التشغيل</li>
+        <li>أي معلومات مالية أو بيانات دفع</li>
+      </ul>
+      <p>يعمل التطبيق بالكامل على جهازك. <strong>لا تغادر أي بيانات هاتفك أبداً.</strong></p>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><div class="card-icon">💾</div><h2>٣. التخزين المحلي فقط</h2></div>
+      <p>يحفظ MetriCon البيانات التالية <strong>محلياً على جهازك فقط</strong>:</p>
+      <ul>
+        <li>الفئات المفضلة (مثل: "الطول"، "الوزن")</li>
+        <li>وضع العرض المفضل (داكن / فاتح)</li>
+        <li>اللغة المفضلة (العربية / الإنجليزية)</li>
+      </ul>
+      <p>تُحفظ هذه البيانات باستخدام نظام SharedPreferences في Android ولا تُنقل إلى أي مكان. يمكنك حذفها في أي وقت عبر: <em>الإعدادات ← التطبيقات ← MetriCon ← مسح البيانات</em>.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><div class="card-icon">📡</div><h2>٤. الوصول للإنترنت</h2></div>
+      <p>MetriCon <strong>لا يحتاج ولا يستخدم</strong> اتصالاً بالإنترنت. التطبيق لا:</p>
+      <ul>
+        <li>يتصل بأي خادم أو واجهة برمجية خارجية (API)</li>
+        <li>يُحمِّل أي محتوى من الإنترنت أو تحديثات خارجية</li>
+        <li>يُزامن أي بيانات على السحابة</li>
+        <li>يُنفِّذ أي طلبات شبكة من أي نوع</li>
+      </ul>
+      <p>جميع حسابات تحويل الوحدات تتم محلياً باستخدام معادلات رياضية مُدمجة. التطبيق يعمل بشكل مثالي في <strong>وضع الطائرة</strong>.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><div class="card-icon">👥</div><h2>٥. خدمات الطرف الثالث</h2></div>
+      <p>MetriCon <strong>لا يدمج</strong> أي خدمات من طرف ثالث، بما في ذلك:</p>
+      <ul>
+        <li>لا شبكات إعلانية (Google AdMob، Facebook Audience Network، إلخ)</li>
+        <li>لا منصات تحليلات (Firebase Analytics، Mixpanel، Amplitude، إلخ)</li>
+        <li>لا خدمات تقارير الأعطال (Crashlytics، Sentry، Bugsnag، إلخ)</li>
+        <li>لا SDKs لتسجيل الدخول الاجتماعي</li>
+        <li>لا معالجات دفع أو SDKs للمشتريات داخل التطبيق</li>
+        <li>لا خدمات تخزين سحابي أو مزامنة</li>
+      </ul>
+      <p>لا يوجد <strong>أي طرف ثالث</strong> لديه أي وصول لأي معلومات عن استخدامك للتطبيق.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><div class="card-icon">👶</div><h2>٦. خصوصية الأطفال (COPPA)</h2></div>
+      <p>MetriCon مناسب لجميع الأعمار بما في ذلك الأطفال دون سن ١٣ عاماً. نظراً لأننا لا نجمع أي بيانات شخصية، يمتثل التطبيق بالكامل لـ <strong>قانون COPPA</strong> وسياسة <strong>Google Play للعائلات</strong>.</p>
+      <p>يمكن للآباء والأمهات السماح لأطفالهم باستخدام MetriCon دون أي قلق بشأن الخصوصية.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><div class="card-icon">🔐</div><h2>٧. أمان البيانات</h2></div>
+      <p>نظراً لأن MetriCon لا يجمع بيانات شخصية ولا يُنشئ اتصالات شبكية، فإن المخاطر الأمنية التقليدية لا تنطبق هنا.</p>
+      <p>التفضيلات المحلية البسيطة محمية بواسطة نظام صندوق الحماية (Sandbox) القياسي في Android. يستخدم الإصدار النهائي <strong>تشفير الكود (R8/ProGuard)</strong> لحماية سلامة التطبيق.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><div class="card-icon">🛡️</div><h2>٨. صلاحيات التطبيق</h2></div>
+      <p>MetriCon <strong>لا يطلب أي صلاحيات خطيرة</strong>. التطبيق لا يطلب الوصول إلى:</p>
+      <ul>
+        <li>الكاميرا أو الميكروفون</li>
+        <li>الموقع الجغرافي (GPS أو الشبكة)</li>
+        <li>جهات الاتصال أو سجل المكالمات</li>
+        <li>الملفات أو التخزين على جهازك</li>
+        <li>حالة الهاتف أو هويته</li>
+        <li>البيانات البيومترية</li>
+        <li>الأجهزة القريبة أو البلوتوث</li>
+      </ul>
+      <p>الصلاحية الوحيدة الضمنية هي <code>PROCESS_TEXT</code>، وهي ميزة Android قياسية تتيح لـ MetriCon الظهور كخيار عند تحديد النص في تطبيقات أخرى.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><div class="card-icon">⚖️</div><h2>٩. حقوقك (GDPR وCCPA والقوانين المعمول بها)</h2></div>
+      <p>نظراً لأننا لا نجمع بيانات شخصية، لا يوجد شيء للوصول إليه أو تصحيحه أو حذفه أو نقله. ومع ذلك، لديك تحكم كامل:</p>
+      <ul>
+        <li><strong>حق الحذف:</strong> امسح بيانات التطبيق عبر الإعدادات ← التطبيقات ← MetriCon ← مسح البيانات</li>
+        <li><strong>حق قابلية النقل:</strong> غير منطبق — لا بيانات خارجية</li>
+        <li><strong>حق الاعتراض:</strong> غير منطبق — لا معالجة بيانات</li>
+        <li><strong>إلغاء التثبيت:</strong> يحذف جميع البيانات المحلية فوراً</li>
+      </ul>
+      <p>تنطبق هذه الحقوق بغض النظر عن اختصاصك القضائي (الاتحاد الأوروبي/GDPR، كاليفورنيا/CCPA، وغيرها).</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><div class="card-icon">🔄</div><h2>١٠. التغييرات على هذه السياسة</h2></div>
+      <p>قد نُحدِّث هذه السياسة عند إصدار إصدارات جديدة. إذا قدّمنا ممارسات جديدة للبيانات، سنقوم بـ:</p>
+      <ul>
+        <li>تحديث هذه الصفحة بتاريخ سريان جديد</li>
+        <li>إخطار المستخدمين من خلال ملاحظات الإصدار على Google Play</li>
+        <li>طلب موافقة صريحة قبل البدء في أي جمع للبيانات</li>
+      </ul>
+      <p>استمرار استخدام التطبيق بعد أي تغييرات يُعدّ قبولاً للسياسة المُحدَّثة.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><div class="card-icon">✅</div><h2>١١. إفصاح أمان بيانات Google Play</h2></div>
+      <p>امتثالاً لمتطلبات Google Play لأمان البيانات:</p>
+      <ul>
+        <li><strong>البيانات المجموعة:</strong> لا شيء</li>
+        <li><strong>البيانات المشتركة مع أطراف ثالثة:</strong> لا شيء</li>
+        <li><strong>تشفير البيانات أثناء النقل:</strong> غير منطبق (لا نشاط شبكي)</li>
+        <li><strong>يمكن للمستخدمين طلب حذف البيانات:</strong> نعم — عبر مسح البيانات في إعدادات الجهاز</li>
+        <li><strong>يتبع سياسة Google Play للعائلات:</strong> نعم</li>
+        <li><strong>الممارسات الأمنية مُحقَّقة:</strong> نعم — تشفير الكود (R8) مُفعَّل</li>
+      </ul>
+    </div>
+
+  </div><!-- /content-ar -->
+
+  <footer id="footer-en">© 2024 MetriCon — All rights reserved</footer>
+  <footer id="footer-ar" style="display:none" dir="rtl">© ٢٠٢٤ MetriCon — جميع الحقوق محفوظة</footer>
+
+</div><!-- /container -->
+
+<script>
+  function setLang(lang) {
+    document.getElementById('content-en').style.display = lang === 'en' ? '' : 'none';
+    document.getElementById('content-ar').style.display = lang === 'ar' ? '' : 'none';
+    document.getElementById('footer-en').style.display  = lang === 'en' ? '' : 'none';
+    document.getElementById('footer-ar').style.display  = lang === 'ar' ? '' : 'none';
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.getElementById('btn-ar').classList.toggle('active', lang === 'ar');
+    document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+    document.documentElement.setAttribute('lang', lang);
+  }
+</script>
+</body>
+</html>
